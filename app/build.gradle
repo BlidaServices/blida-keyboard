@@ -1,12 +1,16 @@
 apply plugin: 'com.android.application'
 
 android {
-    signingConfigs {
-        debugFixed {
-            storeFile file(System.getenv("DEBUG_KEYSTORE") ?: "${System.properties['user.home']}/.android/debug.keystore")
-            storePassword System.getenv("DEBUG_KEYSTORE_PASSWORD") ?: "android"
-            keyAlias System.getenv("DEBUG_KEY_ALIAS") ?: "androiddebugkey"
-            keyPassword System.getenv("DEBUG_KEY_PASSWORD") ?: "android"
+    def ksPath = System.getenv("DEBUG_KEYSTORE") ?: "${System.properties['user.home']}/.android/debug.keystore"
+    def ksFile = file(ksPath)
+    if (ksFile.exists()) {
+        signingConfigs {
+            debugFixed {
+                storeFile ksFile
+                storePassword System.getenv("DEBUG_KEYSTORE_PASSWORD") ?: "android"
+                keyAlias System.getenv("DEBUG_KEY_ALIAS") ?: "androiddebugkey"
+                keyPassword System.getenv("DEBUG_KEY_PASSWORD") ?: "android"
+            }
         }
     }
     defaultConfig {
@@ -19,7 +23,9 @@ android {
     }
     buildTypes {
         debug {
-            signingConfig signingConfigs.debugFixed
+            if (ksFile.exists()) {
+                signingConfig signingConfigs.debugFixed
+            }
         }
         release {
             minifyEnabled true
