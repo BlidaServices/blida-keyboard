@@ -385,11 +385,190 @@ public final class SubtypeLocaleUtils {
             switch (mLocale) {
                 case LOCALE_ENGLISH_UNITED_STATES:
                     addLayout(LAYOUT_AZERTY);
+                    addLayout(LAYOUT_QWERTY);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_AFRIKAANS:
+                case LOCALE_AZERBAIJANI_AZERBAIJAN:
+                case LOCALE_INDONESIAN_1:
+                case LOCALE_INDONESIAN_2:
+                case LOCALE_ICELANDIC:
+                case LOCALE_ITALIAN:
+                case LOCALE_LITHUANIAN:
+                case LOCALE_LATVIAN:
+                case LOCALE_MALAY_MALAYSIA:
+                case LOCALE_DUTCH:
+                case LOCALE_POLISH:
+                case LOCALE_ROMANIAN:
+                case LOCALE_SLOVAK:
+                case LOCALE_SWAHILI:
+                case LOCALE_VIETNAMESE:
+                case LOCALE_ZULU:
+                    addLayout(LAYOUT_QWERTY);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_CZECH:
+                case LOCALE_GERMAN:
+                case LOCALE_CROATIAN:
+                case LOCALE_HUNGARIAN:
+                case LOCALE_SLOVENIAN:
+                    addLayout(LAYOUT_QWERTZ);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_FRENCH_CANADA:
+                    addLayout(LAYOUT_QWERTY);
+                    addLayout(LAYOUT_ERGOL, R.string.subtype_ergol);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_FRENCH:
+                    addLayout(LAYOUT_AZERTY);
+                    addLayout(LAYOUT_BEPO);
+                    addLayout(LAYOUT_ERGOL, R.string.subtype_ergol);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_DUTCH_BELGIUM:
+                    addLayout(LAYOUT_AZERTY);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_CATALAN:
+                case LOCALE_SPANISH:
+                case LOCALE_SPANISH_UNITED_STATES:
+                case LOCALE_SPANISH_LATIN_AMERICA:
+                case LOCALE_BASQUE_SPAIN:
+                case LOCALE_GALICIAN_SPAIN:
+                case LOCALE_TAGALOG:
+                    addLayout(LAYOUT_SPANISH);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_ESPERANTO:
+                    addLayout(LAYOUT_SPANISH);
+                    break;
+                case LOCALE_DANISH:
+                case LOCALE_ESTONIAN_ESTONIA:
+                case LOCALE_FINNISH:
+                case LOCALE_NORWEGIAN_BOKMAL:
+                case LOCALE_SWEDISH:
+                    addLayout(LAYOUT_NORDIC);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_FRENCH_SWITZERLAND:
+                    addLayout(LAYOUT_SWISS);
+                    addLayout(LAYOUT_BEPO);
+                    addLayout(LAYOUT_ERGOL, R.string.subtype_ergol);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_GERMAN_SWITZERLAND:
+                case LOCALE_ITALIAN_SWITZERLAND:
+                    addLayout(LAYOUT_SWISS);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_TURKISH:
+                    addLayout(LAYOUT_QWERTY);
+                    addLayout(LAYOUT_TURKISH_Q, R.string.subtype_q);
+                    addLayout(LAYOUT_TURKISH_F, R.string.subtype_f);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_UZBEK_UZBEKISTAN:
+                    addLayout(LAYOUT_UZBEK);
+                    addGenericLayouts();
                     break;
                 case LOCALE_ARABIC:
                     addLayout(LAYOUT_ARABIC);
                     break;
-                default:
+                case LOCALE_BELARUSIAN_BELARUS:
+                case LOCALE_KAZAKH:
+                case LOCALE_KYRGYZ:
+                case LOCALE_RUSSIAN:
+                case LOCALE_UKRAINIAN:
+                    addLayout(LAYOUT_EAST_SLAVIC);
+                    break;
+                case LOCALE_BULGARIAN:
+                    addLayout(LAYOUT_BULGARIAN);
+                    addLayout(LAYOUT_BULGARIAN_BDS, R.string.subtype_bds);
+                    break;
+                case LOCALE_BENGALI_BANGLADESH:
+                    addLayout(LAYOUT_BENGALI_UNIJOY);
+                    addLayout(LAYOUT_BENGALI_AKKHOR, R.string.subtype_akkhor);
+                    break;
+                case LOCALE_BENGALI_INDIA:
+                    addLayout(LAYOUT_BENGALI);
+                    break;
+                case LOCALE_GREEK:
+                    addLayout(LAYOUT_GREEK);
+                    break;
+                case LOCALE_PERSIAN:
+                    addLayout(LAYOUT_FARSI);
+                    break;
+                case LOCALE_HINDI:
+                    addLayout(LAYOUT_HINDI);
+                    addLayout(LAYOUT_HINDI_COMPACT, R.string.subtype_compact);
+                    break;
+                case LOCALE_ARMENIAN_ARMENIA:
+                    addLayout(LAYOUT_ARMENIAN_PHONETIC);
+                    break;
+                case LOCALE_HEBREW_1:
+                case LOCALE_HEBREW_2:
+                    addLayout(LAYOUT_HEBREW);
+                    break;
+                case LOCALE_GEORGIAN_GEORGIA:
+                    addLayout(LAYOUT_GEORGIAN);
+                    break;
+                case LOCALE_KHMER_CAMBODIA:
+                    addLayout(LAYOUT_KHMER);
+                    break;
+                case LOCALE_KANNADA_INDIA:
+                    addLayout(LAYOUT_KANNADA);
+                    break;
+                case LOCALE_LAO_LAOS:
+                    addLayout(LAYOUT_LAO);
+                    break;
+                case LOCALE_MACEDONIAN:
+                    addLayout(LAYOUT_MACEDONIAN);
+                    break;
+                case LOCALE_MALAYALAM_INDIA:
+                    addLayout(LAYOUT_MALAYALAM);
+                    break;
+                case LOCALE_MONGOLIAN_MONGOLIA:
+                    addLayout(LAYOUT_MONGOLIAN);
+                    break;
+                case LOCALE_MARATHI_INDIA:
+                    addLayout(LAYOUT_MARATHI);
+                    break;
+                case LOCALE_NEPALI_NEPAL:
+                    addLayout(LAYOUT_NEPALI_ROMANIZED);
+                    addLayout(LAYOUT_NEPALI_TRADITIONAL, R.string.subtype_traditional);
+                    break;
+                case LOCALE_SAKHA:
+                    addLayout(LAYOUT_SAKHA);
+                    break;
+                case LOCALE_SERBIAN:
+                    addLayout(LAYOUT_SERBIAN);
+                    break;
+                case LOCALE_SERBIAN_LATIN:
+                    addLayout(LAYOUT_SERBIAN_QWERTZ);
+                    addGenericLayouts();
+                    break;
+                case LOCALE_TAMIL_INDIA:
+                case LOCALE_TAMIL_SINGAPORE:
+                    addLayout(LAYOUT_TAMIL);
+                    break;
+                case LOCALE_TELUGU_INDIA:
+                    addLayout(LAYOUT_TELUGU);
+                    break;
+                case LOCALE_TAJIK:
+                    addLayout(LAYOUT_TAJIK);
+                    break;
+                case LOCALE_THAI:
+                    addLayout(LAYOUT_THAI);
+                    break;
+                case LOCALE_URDU:
+                    addLayout(LAYOUT_URDU);
+                    break;
+                case LOCALE_PORTUGUESE_BRAZIL:
+                case LOCALE_PORTUGUESE_PORTUGAL:
+                    addLayout(LAYOUT_QWERTY);
+                    addLayout(LAYOUT_HCESAR, R.string.subtype_hcesar);
+                    addGenericLayouts();
                     break;
             }
             return mSubtypes;

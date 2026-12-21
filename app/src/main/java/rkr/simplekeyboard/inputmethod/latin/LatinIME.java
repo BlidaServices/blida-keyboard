@@ -328,6 +328,7 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
     public void setInputView(final View view) {
         super.setInputView(view);
         mInputView = view;
+        setupToolbar(view);
         updateSoftInputWindowLayoutParameters();
         view.requestApplyInsets();
     }
