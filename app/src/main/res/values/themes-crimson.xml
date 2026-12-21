@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style name="KeyboardTheme.Crimson">
+        <item name="inputViewStyle">@style/InputView</item>
+        <item name="keyboardStyle">@style/Keyboard.Crimson</item>
+        <item name="keyboardViewStyle">@style/KeyboardView.Crimson</item>
+        <item name="mainKeyboardViewStyle">@style/MainKeyboardView.Crimson</item>
+        <item name="moreKeysKeyboardStyle">@style/MoreKeysKeyboard.Crimson</item>
+        <item name="moreKeysKeyboardViewStyle">@style/MoreKeysKeyboardView.Crimson</item>
+        <item name="functionalTextColor">@color/key_text_color_lxx_dark</item>
+        <item name="popupPanelBackgroundColor">#4A1414</item>
+        <item name="keyPressedBackgroundColor">@color/key_background_pressed_lxx_dark</item>
+        <item name="keyNormalBackgroundColor">@color/key_background_normal_lxx_dark</item>
+    </style>
+    <style name="Keyboard.Crimson" parent="Keyboard" />
+    <style name="KeyboardView.Crimson" parent="KeyboardView">
+        <item name="android:background">#2B0B0B</item>
+        <item name="keyBackground">@drawable/btn_keyboard_key</item>
+        <item name="functionalKeyBackground">@drawable/btn_keyboard_key</item>
+        <item name="spacebarBackground">@drawable/btn_keyboard_spacebar</item>
+        <item name="keyTextColor">@color/key_text_color_lxx_dark</item>
+        <item name="keyTextInactivatedColor">@color/key_functional_text_color_lxx_dark</item>
+        <item name="keyHintLetterColor">@color/key_hint_letter_color_lxx_dark</item>
+        <item name="keyHintLabelColor">@color/key_text_inactive_color_lxx_dark</item>
+        <item name="keyShiftedLetterHintInactivatedColor">@color/key_text_inactive_color_lxx_dark</item>
+        <item name="keyShiftedLetterHintActivatedColor">@color/key_text_color_lxx_dark</item>
+        <item name="keyPreviewTextColor">@color/key_text_color_lxx_dark</item>
+    </style>
+    <style name="MainKeyboardView.Crimson" parent="KeyboardView.Crimson">
+        <item name="keyPreviewBackground">@drawable/keyboard_key_feedback_background</item>
+        <item name="keyPreviewHeight">@dimen/config_key_preview_height_lxx</item>
+        <item name="keyPreviewWidth">@dimen/config_key_preview_width_lxx</item>
+        <item name="keyPreviewOffset">@dimen/config_key_preview_offset_lxx</item>
+        <item name="keyPreviewDismissAnimator">@anim/key_preview_dismiss_lxx</item>
+        <item name="languageOnSpacebarTextColor">@color/key_text_inactive_color_lxx_dark</item>
+    </style>
+    <style name="MoreKeysKeyboard.Crimson" parent="Keyboard.Crimson">
+        <item name="keyboardTopPadding">0%p</item>
+        <item name="keyboardBottomPadding">0%p</item>
+        <item name="horizontalGap">0%p</item>
+    </style>
+    <style name="MoreKeysKeyboardView.Crimson" parent="KeyboardView.Crimson">
+        <item name="android:background">@drawable/keyboard_popup_panel_background</item>
+        <item name="keyBackground">@drawable/btn_keyboard_key_popup</item>
+        <item name="keyTypeface">normal</item>
+        <item name="verticalCorrection">@dimen/config_more_keys_keyboard_vertical_correction</item>
+    </style>
+</resources>
